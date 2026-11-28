@@ -1,0 +1,8 @@
+{
+  "name": "CognitoPlay",
+  "description": "CognitoPlay — Games Meet Learning. A curated hub of sports action games and educational brain puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
